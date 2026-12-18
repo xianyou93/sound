@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "effects/punch-12-contact-edit.mp3",
+      "bytes": 3701,
+      "sha256": "fe4c4a933730b584c24432e3668b99299ad6cf323412257db224a32effd26c1d",
+      "title": "Punch #12",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/punch-12-s2467.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Trimmed, faded, transcoded."
+    },
+    {
+      "path": "ambience/forest-3-loop-excerpt.mp3",
+      "bytes": 250820,
+      "sha256": "bcb3eb11574b2b6915c32314446b9609a7bea1fc8d753cad736d6c4eb105c13f",
+      "title": "Forest #3",
+      "author": "Pierre SIBANARCO",
+      "source": "https://bigsoundbank.com/forest-3-s2715.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Loop excerpt; transcoded."
+    },
+    {
+      "path": "foley/gravel-step-1.mp3",
+      "bytes": 3804,
+      "sha256": "e092cd553c39bd3e1bc4a85c1382feb79b501f2ab82739df0b1614043b50df61",
+      "title": "Step on gravels",
+      "author": "Pierre",
+      "source": "https://bigsoundbank.com/step-on-gravel-s0085.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpt 1 of 3; transcoded."
+    },
+    {
+      "path": "foley/gravel-step-2.mp3",
+      "bytes": 3386,
+      "sha256": "c1e3148332c0715f759aabf2dc8270ccb8fcb732ca075a7294c56d7cadfdb768",
+      "title": "Step on gravels",
+      "author": "Pierre",
+      "source": "https://bigsoundbank.com/step-on-gravel-s0085.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpt 2 of 3; transcoded."
+    },
+    {
+      "path": "foley/gravel-step-3.mp3",
+      "bytes": 4013,
+      "sha256": "498665642b780f6c874e2449bf5a0e9b0ddb073d9279ed762658be0de2afcffe",
+      "title": "Step on gravels",
+      "author": "Pierre",
+      "source": "https://bigsoundbank.com/step-on-gravel-s0085.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Excerpt 3 of 3; transcoded."
+    },
+    {
+      "path": "effects/sword-air-filtered-thrust.mp3",
+      "bytes": 1636,
+      "sha256": "009531cad4481c00fc0603076a8e69a5471131c2335a3f434279f37d53f3e178",
+      "title": "Sword Through the Air",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/sword-through-the-air-s0128.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Trimmed, filtered, faded, transcoded; alternative thrust."
+    },
+    {
+      "path": "effects/sword-air-sweep-edit.mp3",
+      "bytes": 4849,
+      "sha256": "8df45cd6e60990590aa06d6b1916af443ebb37a2dae3cd6e08d204fdfb5acf63",
+      "title": "Sword Through the Air",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/sword-through-the-air-s0128.html",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Trimmed and transcoded; alternative sweep."
+    },
+    {
+      "path": "music/eastern-thought-mono-loop.mp3",
+      "bytes": 1571648,
+      "sha256": "bb1ca93afce2c02eca0b3fe19d938ef5f20d2f4a482a38beec58d5c8bd569865",
+      "title": "Eastern Thought (ISRC USUAN1100682)",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100682",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Transcoded to mono and short fades applied at both ends for looping."
+    }
+  ]
+}
