@@ -63,6 +63,52 @@
       "verification": "作者页核商用、改编、再分发；官方 OGG 已下载并解码，2,488,635 字节与官方页面结构化元数据相同。未完成主观试听、目标场景与循环听感。",
       "status": "pending",
       "storage": "external_reference"
+    },
+    {
+      "id": "bigsoundbank-0085",
+      "category": "footsteps",
+      "name": "Step on gravels",
+      "author": "Pierre（原页署名）",
+      "source": "https://bigsoundbank.com/step-on-gravel-s0085.html",
+      "version": "0085，2026-12-18 核查",
+      "license": "CC0-1.0",
+      "license_evidence": "https://bigsoundbank.com/step-on-gravel-s0085.html",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "非强制；保留作者与来源",
+      "use_cases": [
+        "碎石脚步"
+      ],
+      "format": "Ogg Vorbis, 44.1 kHz mono",
+      "quality": "8.150204 秒，252055 B；主观质量未验",
+      "sha256": "376c62c96cef321682584ed5787a39684d1ee24024fa9f37188f861dfaf045f6",
+      "verification": "作者资产页标注 CC0；官方 Ogg 下载、文件大小与页面声明相符，ffprobe 读出格式及长度。尚无试听与实际游戏表现结论。",
+      "status": "pending",
+      "storage": "external_reference"
+    },
+    {
+      "id": "bigsoundbank-0128",
+      "category": "weapons",
+      "name": "Sword Through the Air",
+      "author": "Joseph SARDIN",
+      "source": "https://bigsoundbank.com/sword-through-the-air-s0128.html",
+      "version": "0128，2026-12-18 核查",
+      "license": "CC0-1.0",
+      "license_evidence": "https://bigsoundbank.com/sword-through-the-air-s0128.html",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "非强制；保留作者与来源",
+      "use_cases": [
+        "挥剑破空，不作命中声"
+      ],
+      "format": "Ogg Vorbis, 44.1 kHz mono",
+      "quality": "0.548571 秒，14170 B；主观质量未验",
+      "sha256": "2c02de65de9a93f005a846d63e8468c2e9c3d7bbf65f3fd32dbb612b261cf557",
+      "verification": "作者资产页标注 CC0；官方 Ogg 下载、文件大小与页面声明相符，ffprobe 读出格式及长度。尚无试听与实际游戏表现结论。",
+      "status": "pending",
+      "storage": "external_reference"
     }
   ]
 }
