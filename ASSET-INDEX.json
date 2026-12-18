@@ -106,9 +106,16 @@
       "format": "Ogg Vorbis, 44.1 kHz mono",
       "quality": "0.548571 秒，14170 B；主观质量未验",
       "sha256": "2c02de65de9a93f005a846d63e8468c2e9c3d7bbf65f3fd32dbb612b261cf557",
-      "verification": "作者资产页标注 CC0；官方 Ogg 下载、文件大小与页面声明相符，ffprobe 读出格式及长度。尚无试听与实际游戏表现结论。",
+      "verification": "作者资产页标注 CC0；官方 Ogg 下载、文件大小与页面声明相符，ffprobe 读出格式及长度。尚无试听与实际游戏表现结论。 此备份重新下载原作者 Ogg，逐字节校验 SHA-256 与原索引相符。",
       "status": "pending",
-      "storage": "external_reference"
+      "storage": "in_repository",
+      "files": [
+        {
+          "path": "assets/weapons/bigsoundbank-0128/sword-through-the-air.ogg",
+          "bytes": 14170,
+          "sha256": "2c02de65de9a93f005a846d63e8468c2e9c3d7bbf65f3fd32dbb612b261cf557"
+        }
+      ]
     }
   ]
 }
