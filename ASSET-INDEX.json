@@ -40,5 +40,29 @@
     "pending",
     "retired"
   ],
-  "assets": []
+  "assets": [
+    {
+      "id": "bigsoundbank-pierre-sibanarco-forest-2715",
+      "category": "ambience",
+      "name": "Forest #3",
+      "author": "Pierre SIBANARCO",
+      "source": "https://bigsoundbank.com/forest-3-s2715.html",
+      "version": "2715，2026-12-18 核查",
+      "license": "CC0-1.0（作者发布的单件页面）",
+      "license_evidence": "https://bigsoundbank.com/forest-3-s2715.html",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "非强制；保留原作者与来源",
+      "use_cases": [
+        "林间鸟鸣/环境底声候选"
+      ],
+      "format": "Ogg Vorbis, stereo, 48 kHz, 160.600188 s",
+      "quality": "来源为实录；此压缩版 123966 bps，未做主观质量验收",
+      "sha256": "19dcad5304937268d463896e773849d72da6f19c1b98c03b0e488370f399a15b",
+      "verification": "作者页核商用、改编、再分发；官方 OGG 已下载并解码，2,488,635 字节与官方页面结构化元数据相同。未完成主观试听、目标场景与循环听感。",
+      "status": "pending",
+      "storage": "external_reference"
+    }
+  ]
 }
