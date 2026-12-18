@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "library": "sound",
+  "categories": {
+    "music": "背景、地图、战斗与剧情音乐",
+    "ambience": "环境声音",
+    "combat": "战斗通用音效",
+    "weapons": "武器音效",
+    "skills": "技能音效",
+    "creatures": "动物与怪物音效",
+    "footsteps": "脚步与移动声音",
+    "interaction": "交互反馈音效",
+    "ui": "界面音效",
+    "voice": "配音资源",
+    "instruments": "可再分发乐器采样"
+  },
+  "asset_required_fields": [
+    "id",
+    "category",
+    "name",
+    "author",
+    "source",
+    "version",
+    "license",
+    "license_evidence",
+    "commercial_use",
+    "modification",
+    "redistribution",
+    "attribution",
+    "use_cases",
+    "format",
+    "quality",
+    "sha256",
+    "verification",
+    "status",
+    "storage"
+  ],
+  "statuses": [
+    "verified",
+    "pending",
+    "retired"
+  ],
+  "assets": []
+}
