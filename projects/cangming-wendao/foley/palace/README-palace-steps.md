@@ -1,0 +1,2 @@
+# Palace paving footsteps
+Two original deterministic mono 24 kHz, 235 ms synthesized foley cues by the Cangming Wendao project. No sampling or external audio, executable Python generation source included. Authorized project-owned material for the user sound library. SHA-256 checked in the game builder. In-game trigger: grounded real movement on palace paving only, same voice priority as other footsteps. No third-party credits apply to these two files.
