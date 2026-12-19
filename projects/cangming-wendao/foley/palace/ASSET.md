@@ -1,0 +1,2 @@
+# Stone mechanism pilot
+Original workspace synthesis, no input audio, artist recording or sample library. The source is stone-mechanism.py, Python standard library; deterministic 24 kHz mono PCM. Usage: python3 stone-mechanism.py stone-mechanism-pilot.wav. For this project and its reusable sound library. The short stone latch, sliding roll and settling tail are synchronized to the side door moving in the actual game. No external attribution.
