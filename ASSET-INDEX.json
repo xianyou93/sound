@@ -116,6 +116,99 @@
           "sha256": "2c02de65de9a93f005a846d63e8468c2e9c3d7bbf65f3fd32dbb612b261cf557"
         }
       ]
+    },
+    {
+      "id": "ace-step-v15-xl-yun-yin-song-lan",
+      "category": "music",
+      "name": "云隐松岚",
+      "author": "仓库所有者委托生成 / ACE-Step v1.5 XL",
+      "source": "https://acemusic.ai/ace-step/",
+      "version": "2026-12-22 原创生成；第1版",
+      "license": "ACE Music Terms §4.2（本次模型生成输出；非 CC0，不主张排他版权）",
+      "license_evidence": "https://acemusic.ai/terms/",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "平台署名非强制；保留 ACE-Step v1.5 XL 来源和第4.2节。仓库公开存储经所有者明确授权；不自动授予其他下载者独立商用许可。",
+      "use_cases": [
+        "古风仙侠背景音乐",
+        "备选配乐"
+      ],
+      "format": "MP3, stereo, 48 kHz, 192 kbps, 160.032 s",
+      "quality": "原始音频码流不变；独立重封装只改标签、移除账号元数据和封面。",
+      "sha256": "b21828c428f11fb253672cb68ebd8ea42c890585ed9f952de8f2e70e8d8121a1",
+      "verification": "官方模型与免费账户已核；官方原始MP3导出、完整解码、音频码流SHA相同。所有者试听并选第三版；未保证版权排他或其他用户使用权。",
+      "status": "verified",
+      "storage": "in_repository",
+      "files": [
+        {
+          "path": "assets/music/ace-step-v15-xl/yun-yin-song-lan.mp3",
+          "bytes": 3841440,
+          "sha256": "b21828c428f11fb253672cb68ebd8ea42c890585ed9f952de8f2e70e8d8121a1"
+        }
+      ]
+    },
+    {
+      "id": "ace-step-v15-xl-song-feng-hui-meng",
+      "category": "music",
+      "name": "松风回梦",
+      "author": "仓库所有者委托生成 / ACE-Step v1.5 XL",
+      "source": "https://acemusic.ai/ace-step/",
+      "version": "2026-12-22 原创生成；第2版",
+      "license": "ACE Music Terms §4.2（本次模型生成输出；非 CC0，不主张排他版权）",
+      "license_evidence": "https://acemusic.ai/terms/",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "平台署名非强制；保留 ACE-Step v1.5 XL 来源和第4.2节。仓库公开存储经所有者明确授权；不自动授予其他下载者独立商用许可。",
+      "use_cases": [
+        "古风仙侠背景音乐",
+        "备选配乐"
+      ],
+      "format": "MP3, stereo, 48 kHz, 192 kbps, 160.032 s",
+      "quality": "原始音频码流不变；独立重封装只改标签、移除账号元数据和封面。",
+      "sha256": "790f5e76853fb8fd4f35977dd06c41d4157b76bf51a8131c7d03440d54e5a25d",
+      "verification": "官方模型与免费账户已核；官方原始MP3导出、完整解码、音频码流SHA相同。所有者试听并选第三版；未保证版权排他或其他用户使用权。",
+      "status": "verified",
+      "storage": "in_repository",
+      "files": [
+        {
+          "path": "assets/music/ace-step-v15-xl/song-feng-hui-meng.mp3",
+          "bytes": 3841440,
+          "sha256": "790f5e76853fb8fd4f35977dd06c41d4157b76bf51a8131c7d03440d54e5a25d"
+        }
+      ]
+    },
+    {
+      "id": "ace-step-v15-xl-qing-xiao-wen-dao",
+      "category": "music",
+      "name": "清霄问道",
+      "author": "仓库所有者委托生成 / ACE-Step v1.5 XL",
+      "source": "https://acemusic.ai/ace-step/",
+      "version": "2026-12-22 原创生成；第3版",
+      "license": "ACE Music Terms §4.2（本次模型生成输出；非 CC0，不主张排他版权）",
+      "license_evidence": "https://acemusic.ai/terms/",
+      "commercial_use": true,
+      "modification": true,
+      "redistribution": true,
+      "attribution": "平台署名非强制；保留 ACE-Step v1.5 XL 来源和第4.2节。仓库公开存储经所有者明确授权；不自动授予其他下载者独立商用许可。",
+      "use_cases": [
+        "古风仙侠背景音乐",
+        "已选主题曲"
+      ],
+      "format": "MP3, stereo, 48 kHz, 192 kbps, 185.04 s",
+      "quality": "原始音频码流不变；独立重封装只改标签、移除账号元数据和封面。",
+      "sha256": "1de9eaa2c2e324de6061f14129101ab890a9e3b02c2fe1c758e886769c8c3e55",
+      "verification": "官方模型与免费账户已核；官方原始MP3导出、完整解码、音频码流SHA相同。所有者试听并选第三版；未保证版权排他或其他用户使用权。",
+      "status": "verified",
+      "storage": "in_repository",
+      "files": [
+        {
+          "path": "assets/music/ace-step-v15-xl/qing-xiao-wen-dao.mp3",
+          "bytes": 4441632,
+          "sha256": "1de9eaa2c2e324de6061f14129101ab890a9e3b02c2fe1c758e886769c8c3e55"
+        }
+      ]
     }
   ]
 }
